@@ -1,0 +1,177 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>أهمية البرمجة في حياتنا اليومية</title>
+    <style>
+        body {
+            font-family: "Tahoma", Arial, sans-serif;
+            background: linear-gradient(135deg, #e6f0ff, #f5f9ff);
+            margin: 0;
+            padding: 0;
+            color: #1a1a1a;
+        }
+        header {
+            background-color: #0d47a1;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        nav {
+            background-color: #1565c0;
+            padding: 10px;
+            text-align: center;
+        }
+        nav button {
+            background-color: #ffffff;
+            color: #1565c0;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        nav button:hover {
+            background-color: #0d47a1;
+            color: white;
+        }
+        .container {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: none;
+            animation: fadeIn 0.6s ease-in-out;
+        }
+        section.active {
+            display: block;
+        }
+        h2 {
+            color: #0d47a1;
+            margin-bottom: 15px;
+        }
+        p {
+            line-height: 1.9;
+            font-size: 17px;
+        }
+        footer {
+            background-color: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(10px);} 
+            to {opacity: 1; transform: translateY(0);} 
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>منصة أهمية البرمجة في حياتنا اليومية</h1>
+    <p>منصة تعليمية لشرح البرمجة وأثرها في العالم الحديث</p>
+</header>
+
+<nav>
+    <button onclick="showSection('intro')">مقدمة</button>
+    <button onclick="showSection('importance')">أهمية البرمجة</button>
+    <button onclick="showSection('fields')">مجالات البرمجة</button>
+    <button onclick="showSection('future')">مستقبل البرمجة</button>
+</nav>
+
+<div class="container">
+
+    <section id="intro" class="active">
+        <h2>مقدمة عن البرمجة</h2>
+        <p>
+            البرمجة هي لغة العصر الحديث، وهي الوسيلة التي نتواصل بها مع الحاسوب
+            ونأمره بتنفيذ المهام المختلفة. من خلال البرمجة نستطيع إنشاء مواقع
+            إلكترونية، تطبيقات هواتف ذكية، أنظمة ذكية، وألعاب إلكترونية.
+            البرمجة لم تعد مقتصرة على المبرمجين فقط، بل أصبحت مهارة أساسية
+            يحتاجها كل شخص في هذا الزمن.
+        </p>
+        <p>
+            تعلم البرمجة يساعد على تنمية التفكير المنطقي، وحل المشكلات،
+            وزيادة الإبداع، كما أنها تفتح أبواباً واسعة لفرص العمل
+            في مختلف دول العالم.
+        </p>
+    </section>
+
+    <section id="importance">
+        <h2>أهمية البرمجة في حياتنا اليومية</h2>
+        <p>
+            تدخل البرمجة في جميع تفاصيل حياتنا اليومية تقريباً، من الهاتف
+            الذكي الذي نستخدمه، إلى التطبيقات البنكية، ومنصات التواصل
+            الاجتماعي، وحتى السيارات الحديثة والأجهزة المنزلية الذكية.
+        </p>
+        <p>
+            البرمجة تساعد على أتمتة الأعمال وتوفير الوقت والجهد، كما تساهم
+            في تقليل الأخطاء البشرية وزيادة الإنتاجية. بفضل البرمجة
+            أصبحت الخدمات أسرع وأسهل وأكثر دقة.
+        </p>
+        <p>
+            كما أن البرمجة تلعب دوراً مهماً في التعليم، الطب، الهندسة،
+            التجارة الإلكترونية، والذكاء الاصطناعي، مما يجعلها
+            من أهم المهارات في القرن الحادي والعشرين.
+        </p>
+    </section>
+
+    <section id="fields">
+        <h2>مجالات البرمجة</h2>
+        <p>
+            توجد العديد من مجالات البرمجة، منها:
+            برمجة مواقع الويب باستخدام HTML و CSS و JavaScript،
+            برمجة تطبيقات الهواتف الذكية،
+            برمجة الألعاب،
+            تحليل البيانات،
+            والذكاء الاصطناعي.
+        </p>
+        <p>
+            كل مجال من هذه المجالات له أهميته الخاصة ويحتاج إلى مهارات
+            وأدوات مختلفة، لكن جميعها تشترك في الأساس البرمجي
+            والمنطق الصحيح.
+        </p>
+    </section>
+
+    <section id="future">
+        <h2>مستقبل البرمجة</h2>
+        <p>
+            مستقبل البرمجة واعد جداً، حيث يزداد الطلب على المبرمجين
+            يوماً بعد يوم. مع تطور التكنولوجيا والاعتماد الكبير على
+            الأنظمة الرقمية، ستصبح البرمجة من أهم المهارات المطلوبة
+            في سوق العمل.
+        </p>
+        <p>
+            تعلم البرمجة اليوم يعني الاستثمار في المستقبل،
+            وامتلاك أداة قوية تساعدك على الابتكار
+            والمشاركة في بناء عالم رقمي أفضل.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2025 منصة أهمية البرمجة في حياتنا اليومية</p>
+</footer>
+
+<script>
+    function showSection(id) {
+        const sections = document.querySelectorAll('section');
+        sections.forEach(section => section.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
